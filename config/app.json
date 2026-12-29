@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Apk blokir",
+  "packageName": "com.web2apk.apkblokirhpaf",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": []
 }
